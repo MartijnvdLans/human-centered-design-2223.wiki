@@ -2,10 +2,6 @@
 
 Voor deze app test ik Met Eric. Eric zit in een rolstoel en heeft zelf niet de beste motoriek. Eric wilt graag bodylanguage gebruiken tijdens het chatten, maar vind het lastig om emoji's uit te zoeken, vooral omdat er zo veel zijn. 
 
-## Concept
-
-Omdat er nog niet heel veel tijd was om een app te bouwen voor dat we de eerste keer gingen testen had ik een simpele chat gemaakt om te testen hoe Eric zijn motoriek is, wat wel en wat niet haalbaar is om te ontwerpen voor Eric
-
 Het concept dat ik had bedacht was om met je camera emoties te kunnen detecteren en op basis hiervan een emoji of een kleur mee te geven aan de chat. Op deze manier hoeft Eric zich niet zorgen te maken over het uitzoeken van Emoji's om body language uit te drukken.
 
 ## Wat ik wil testen
