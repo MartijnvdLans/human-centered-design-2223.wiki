@@ -1,7 +1,7 @@
 # inhoudsopgave
 
 * [Opdracht](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Opdracht)
-* [User Scenario]()
+* [User Scenario](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/User-Scenario)
 * [Design Principles](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Design-Principles)
 
 ## Prototypes
