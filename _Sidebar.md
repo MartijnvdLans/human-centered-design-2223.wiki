@@ -2,7 +2,7 @@
 
 * [Opdracht]()
 * [User Scenario]()
-* [Design Principles]()
+* [Design Principles](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Design-Principles)
 
 ## Prototypes
 
