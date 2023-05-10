@@ -13,4 +13,4 @@
 ## Testverslagen
 
 * [Testverslag 1](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Testverslag-1)
-* [Testverslag 2]()
+* [Testverslag 2](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Testverslag-2)
