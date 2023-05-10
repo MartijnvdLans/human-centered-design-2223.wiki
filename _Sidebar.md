@@ -6,7 +6,7 @@
 
 ## Prototypes
 
-* [Prototype 1]()
+* [Prototype 1](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Prototype-1)
 * [Prototype 2](https://github.com/MartijnvdLans/human-centered-design-2223/wiki/Prototype-2)
 * [Prototype 3]()
 
