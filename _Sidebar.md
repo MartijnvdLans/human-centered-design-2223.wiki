@@ -1,6 +1,5 @@
 # inhoudsopgave
 
-## name it
 * [Opdracht]()
 * [User Scenario]()
 * [Design Principles]()
