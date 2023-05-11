@@ -21,3 +21,6 @@ voeg gekke dingen aan je ontwerp toe om te kijken of je jouw website nog leuker 
 
 Om extra value te geven door nonsense toe te voegen heb ik 1 van Eric zijn hobbies gebruikt, DnD, om een leuke knop toe te voegen, namelijk een fight button. Met deze speelt er een leuke easter egg af waar een wizard met een knight vecht.
 
+![image](https://github.com/MartijnvdLans/human-centered-design-2223/assets/74150653/4793c00b-8727-4f59-8c39-233156ed24c9)
+
+
