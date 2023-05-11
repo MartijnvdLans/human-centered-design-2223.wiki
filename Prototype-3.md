@@ -8,4 +8,4 @@ Voor de fallback heb ik de oorspronkelijk informatie tekst omgezet naar buttons.
 ## Video
 Ik was heel blij dat mijn eerste gedachte goed was en de camera uit zich zelf aan te laten springen zodat dit Eric weer een handeling scheelt. Eric was het hier namelijk zeker mee eens. Hij benadrukte wel dat zij een snelle optie wilt om te camera uit te kunnen zetten wanneer hij in een publieke setting is. Daarom heb ik in mijn prototype de button nog werkende weten te krijgen.
 
-![image](https://github.com/MartijnvdLans/human-centered-design-2223/assets/74150653/9453b251-cbfe-4037-ae4e-a4eef9281850)
+![image](https://github.com/MartijnvdLans/human-centered-design-2223/blob/main/docs/video.gif?raw=true)
